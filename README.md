@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+[![An image of @akanshkumar1's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/akanshkumar1)](https://holopin.io/@akanshkumar1)
+
+
 <!--
 **akanshkumar1/akanshkumar1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
